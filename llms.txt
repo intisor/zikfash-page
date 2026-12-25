@@ -1,0 +1,27 @@
+# ZikFash
+
+> Offline-first digital measurement book, 2D anatomical measurement rig, AI notebook scanner, and WhatsApp receipt OS built for Nigerian and African tailors.
+
+## Entity & Ownership
+- Legal entity: ZikFash Technology Limited (RC - 9755589, Nigeria)
+- Founder / Engineer: Abdulawwal Intisor (INTITECH) — https://intitech.dev/
+- Canonical website: https://zikfash.com/
+- App (PWA): https://app.zikfash.com/
+- Case study & architecture diagrams: https://intitech.dev/work/zikfash.html
+
+## Core Capabilities
+- Offline-first Blazor WebAssembly + ASP.NET Core PWA with IndexedDB idempotent outbox
+- 2D anatomical measurement rig to prevent cutting mistakes
+- AI handwriting scanner for legacy paper measurement notebooks (Azure Document Intelligence OCR)
+- Order, balance, and Aso-Ebi bulk order tracking with instant WhatsApp receipts
+- Works offline in low-connectivity tailoring workshops
+
+## Key Links
+- Digital measurement book: https://zikfash.com/digital-measurement-book.html
+- Offline tailoring app: https://zikfash.com/offline-tailoring-app.html
+- AI book scanner: https://zikfash.com/ai-measurement-book-scanner.html
+- Fabric yardage calculator: https://zikfash.com/tools/yardage-calculator.html
+- Printable measurement chart: https://zikfash.com/tools/measurement-chart-template.html
+- Paper vs. WhatsApp vs. ZikFash: https://zikfash.com/paper-vs-whatsapp-vs-zikfash.html
+- Built by INTITECH: https://intitech.dev/
+- GitHub: https://github.com/intisor
